@@ -1,0 +1,26 @@
+# robots.txt — يور كير للرعاية الطبية
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+# محركات البحث التقليدية
+User-agent: Googlebot
+Allow: /
+
+# محركات الذكاء الاصطناعي (GEO / AEO) — مسموح بالقراءة للاستشهاد بالمحتوى
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://urcare.sa/sitemap.xml
